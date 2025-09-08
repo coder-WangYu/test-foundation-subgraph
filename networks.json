@@ -1,5 +1,5 @@
 {
-  "mainnet": {
+  "sepolia": {
     "MyToken": {
       "address": "0xac5DD23d07ca061444b984E6ed97308Bb173a327",
       "startBlock": 9152567

@@ -6,7 +6,7 @@ schema:
 dataSources:
   - kind: ethereum
     name: MyToken
-    network: mainnet
+    network: sepolia
     source:
       address: "0xac5DD23d07ca061444b984E6ed97308Bb173a327"
       abi: MyToken
